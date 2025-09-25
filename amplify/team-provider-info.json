@@ -1,0 +1,20 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-facerecognitionfe-dev-dd0e0-authRole",
+      "UnauthRoleArn": "arn:aws:iam::805587178344:role/amplify-facerecognitionfe-dev-dd0e0-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::805587178344:role/amplify-facerecognitionfe-dev-dd0e0-authRole",
+      "Region": "ap-northeast-1",
+      "DeploymentBucketName": "amplify-facerecognitionfe-dev-dd0e0-deployment",
+      "UnauthRoleName": "amplify-facerecognitionfe-dev-dd0e0-unauthRole",
+      "StackName": "amplify-facerecognitionfe-dev-dd0e0",
+      "StackId": "arn:aws:cloudformation:ap-northeast-1:805587178344:stack/amplify-facerecognitionfe-dev-dd0e0/570256a0-c391-11ef-8e4e-0e7068796f33",
+      "AmplifyAppId": "d2bns2fag89det"
+    },
+    "categories": {
+      "auth": {
+        "facerecognitionfe22df941f22df941f": {}
+      }
+    }
+  }
+}

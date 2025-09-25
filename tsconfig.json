@@ -1,0 +1,39 @@
+{
+  "compilerOptions": {
+    "composite": true,
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "plugins": [{ "name": "@yarnpkg/pnpify" }],
+    "target": "es5",
+    "lib": ["dom", "dom.iterable", "esnext"],
+    "types": [""],
+    "allowJs": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "strict": true,
+    "forceConsistentCasingInFileNames": true,
+    "noFallthroughCasesInSwitch": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": false,
+    "jsx": "react-jsx",
+    "typeRoots": ["src/types"],
+    "baseUrl": "./src",
+    "paths": {
+      "@/*": ["./*"],
+      "@*": ["./*"],
+      "@components/*": ["components/*"],
+      "@apis/*": ["apis/*"],
+      "@dataTypes/*": ["types/*"],
+      "@lib/*": ["lib/*"],
+      "@pages/*": ["pages/*"],
+      "@assets/*": ["assets/*"],
+      "@hooks/*": ["hooks/*"],
+      "@recoil/*": ["recoil/*"],
+      "@constants/*": ["constants/*"]
+    }
+  },
+  "include": ["src", "src/assets/**/*", "vite.config.ts", "backend.ts"],
+  "exclude": ["**/tests/*.test.ts"]
+}
